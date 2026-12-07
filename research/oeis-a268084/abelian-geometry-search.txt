@@ -1,0 +1,3 @@
+Compared 8184 counts for 1023 roots against direct substring enumeration.
+Checked 12000 additional bases and their dilations; largest base length 20840605.
+Smallest observed ratio for a base longer than 100: (0.24998071731585036, 3241, 12965, [6482, 1, 6482])

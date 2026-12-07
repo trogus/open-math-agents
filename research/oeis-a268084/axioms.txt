@@ -1,0 +1,6 @@
+'AbelianSliding.quadratic_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbelianSliding.interrupted_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbelianSliding.periodic_catalogue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbelianRunIntervals.run_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbelianRunIntervals.open_edge_odd' depends on axioms: [propext, Quot.sound]
+'AbelianRunIntervals.open_edge_even' depends on axioms: [propext, Quot.sound]
