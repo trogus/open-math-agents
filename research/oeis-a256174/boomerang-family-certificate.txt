@@ -1,0 +1,32 @@
+cofactor 2 exceptional primes [2, 3, 5, 7]
+b 3 spectral candidates 0 surviving 0
+b 4 spectral candidates 0 surviving 0
+b 5 spectral candidates 0 surviving 0
+b 6 spectral candidates 0 surviving 0
+b 9 spectral candidates 0 surviving 0
+b 10 spectral candidates 0 surviving 0
+b 13 spectral candidates 0 surviving 0
+b 14 spectral candidates 0 surviving 0
+cofactor 3 exceptional primes [2, 3, 5, 7, 11, 13, 17, 19, 53, 83, 109]
+b 5 spectral candidates 0 surviving 0
+b 6 spectral candidates 0 surviving 0
+b 8 spectral candidates 0 surviving 0
+b 9 spectral candidates 0 surviving 0
+b 14 spectral candidates 0 surviving 0
+b 15 spectral candidates 0 surviving 0
+b 20 spectral candidates 0 surviving 0
+b 21 spectral candidates 0 surviving 0
+b 32 spectral candidates 0 surviving 0
+b 33 spectral candidates 0 surviving 0
+b 38 spectral candidates 0 surviving 0
+b 39 spectral candidates 0 surviving 0
+b 50 spectral candidates 0 surviving 0
+b 51 spectral candidates 0 surviving 0
+b 56 spectral candidates 0 surviving 0
+b 57 spectral candidates 0 surviving 0
+b 158 spectral candidates 0 surviving 0
+b 159 spectral candidates 0 surviving 0
+b 248 spectral candidates 0 surviving 0
+b 249 spectral candidates 0 surviving 0
+b 326 spectral candidates 0 surviving 0
+b 327 spectral candidates 0 surviving 0
