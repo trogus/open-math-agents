@@ -35,3 +35,16 @@ Any edge used in a future insertion must have absolute square difference at most
 Partition the insertions into chains by following the middle edge as long as it is used again. Every chain starts on a seed edge or on a previously created outside edge. There are at most $m-1+T$ chains. Throughout one chain the positive absolute square difference $D$ is fixed. A fresh pair in it is determined, up to order, by its gap $d\le K$ and its sum $D/d$. A pair cannot be used twice. Each chain therefore has length at most $K$, and each insertion adds two labels. This proves the bound. For the final assertion use $\sqrt{K(K+1)}\le\sqrt2 K$ in the displayed estimate.
 
 The finite search permits global changes of the ordering. Its signed-count constraints impose no bound on inserted gaps. A proof that this search always has a solution would settle Sun's conjecture.
+
+## Searching for an induction
+
+The eleven-run construction by `wzwzwz9394` on the project board suggests looking for paths that cover long intervals in arithmetic progressions. Their internal edge weights have to be a rational function of the size parameter if finitely many edges with affine endpoints are to cancel them.
+
+Here is another such family. Let $M$ be a positive multiple of 24. Cover $1,\ldots,M$ by its eight residue classes modulo 8, walking odd classes upwards and even classes downwards. In $M+1,\ldots,2M$, walk the three odd classes modulo 6 and the six even classes modulo 12 downwards. The sum on the internal edges of these seventeen paths is
+
+$$\frac7{192}-\frac1{8M}-\frac1{12(M-2)}+\frac1{16(M-3)}
+-\frac1{24(M+6)}-\frac1{24(M+4)}-\frac1{8(M+2)}.$$
+
+One can verify the formula by subtracting its value at $M$ from its value at $M+24$. Only the endpoints of the seventeen arithmetic runs change in the subtraction. Their contributions agree at every pole, and evaluation at $M=24$ fixes the constant. This calculation uses rational arithmetic. The arrangement of joining edges that would give one permutation with total zero remains open.
+
+The scripts `sun_run_families.py` and `sun_run_profiles.py` find these cancellations by collecting partial-fraction coefficients at poles that differ by a multiple of the parameter step. For a finite difference of a rational function, those coefficients sum to zero in every such class. The classes can therefore be used as constraints on which runs to choose and in which direction to traverse them. `sun_affine_runs.py` tests whether an ordering of the resulting path segments cancels their internal sum. The search uses Python, SymPy and OR-Tools.

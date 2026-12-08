@@ -60,8 +60,8 @@ def blocks_for(residue,low,middle,high):
     return blocks,core
 
 
-def solve(residue,low,middle,high,seconds,match_constant=True):
-    blocks,core=blocks_for(residue,low,middle,high)
+def solve(residue,low,middle,high,seconds,match_constant=True,custom=None):
+    blocks,core=custom if custom is not None else blocks_for(residue,low,middle,high)
     m=len(blocks)
     mod=cp_model.CpModel()
     arcs=[]
@@ -111,6 +111,7 @@ def solve(residue,low,middle,high,seconds,match_constant=True):
             for k,c in weight(end,start).items():core[k]+=c
         assert not any(v for k,v in core.items() if match_constant or k!='constant')
         print('SYMBOLIC',str(core['constant']),ordered,flush=True)
+        return ordered
 
 
 if __name__=='__main__':
